@@ -1,0 +1,49 @@
+{
+  "from": "Daguerre",
+  "to": "Polaroid",
+  "seed": 7,
+  "nodes": [
+    "Daguerre",
+    "Talbot",
+    "Paris",
+    "Kodak",
+    "Leica",
+    "Polaroid",
+    "Eastman",
+    "Land"
+  ],
+  "edges": [
+    [
+      "Daguerre",
+      "Paris"
+    ],
+    [
+      "Talbot",
+      "Paris"
+    ],
+    [
+      "Paris",
+      "Kodak"
+    ],
+    [
+      "Kodak",
+      "Eastman"
+    ],
+    [
+      "Kodak",
+      "Leica"
+    ],
+    [
+      "Leica",
+      "Polaroid"
+    ],
+    [
+      "Polaroid",
+      "Land"
+    ],
+    [
+      "Eastman",
+      "Polaroid"
+    ]
+  ]
+}
